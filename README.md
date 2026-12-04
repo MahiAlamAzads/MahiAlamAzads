@@ -20,6 +20,12 @@ Full-stack Software Developer with a backend focus, building and maintaining bus
 - **Engineering focus:** Backend architecture, APIs, databases, distributed systems, and production reliability.
 - **Currently building:** Business applications, AI-powered workflows, and scalable backend services.
 
+## GitHub Activity
+
+[![GitHub contribution stats, current streak, and longest streak](https://gitshine.com/card/MahiAlamAzads)](https://gitshine.com/stats/MahiAlamAzads)
+
+*Live card showing all-time contributions, current streak, longest streak, and contribution activity. Stats refresh automatically.*
+
 ## Technical Skills
 
 | Area | Technologies |
