@@ -24,7 +24,9 @@ Full-stack Software Developer with a backend focus, building and maintaining bus
 
 [![GitHub contribution stats, current streak, and longest streak](https://gitshine.com/card/MahiAlamAzads)](https://gitshine.com/stats/MahiAlamAzads)
 
-*Live card showing all-time contributions, current streak, longest streak, and contribution activity. Stats refresh automatically.*
+**[View my interactive GitHub contribution calendar](https://github.com/MahiAlamAzads)** — hover over any daily square in GitHub's contribution graph to see the exact contribution count and date.
+
+*The stats card above displays all-time contributions, current streak, longest streak, and recent activity. Its squares are part of a static image, so daily hover details are available on GitHub's native contribution calendar instead.*
 
 ## Technical Skills
 
