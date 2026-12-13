@@ -83,14 +83,6 @@ Full-stack Software Developer with a backend focus, building and maintaining bus
 
 **Stack:** Node.js, NestJS, Python, PostgreSQL, JWT, API Gateway, Microservices, Next.js
 
-### MessKhata — Mess Management System
-[Live application](https://mess.kiswab.com)
-
-- Built a shared-expense platform for balances, expenses, deposits, fines, and billing cycles.
-- Implemented admin authentication and monthly PDF/Excel reports.
-
-**Stack:** Next.js, TypeScript, Tailwind CSS, PostgreSQL, Prisma
-
 ## Education
 
 **Diploma in Engineering — Computer Science & Technology**  
